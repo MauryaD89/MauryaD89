@@ -19,7 +19,7 @@
 - 🔭 I'm currently building **Full-Stack Web & AI/RAG Decision Support Projects**
 - 🌱 I'm currently sharpening **Data Structures & Algorithms in Java, SQL/DBMS, and Cloud Fundamentals**
 - 💬 Ask me about **Java, Python, React, Node.js, SQL, MongoDB, Firebase, and Gemini API**
-- 📫 Reach me at **your-email@gmail.com**
+- 📫 Reach me at **mauryd2006@gmail.com**
 - ⚡ I enjoy solving real-world problems through clean backend architecture and practical AI integration
 
 ---
@@ -27,10 +27,10 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/your-linkedin-id" target="_blank">
+  <a href="https://www.linkedin.com/in/dharmendra-maurya2006" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/your-leetcode-id" target="_blank">
+  <a href="https://leetcode.com/u/llD6y6qfzB/" target="_blank">
     <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
