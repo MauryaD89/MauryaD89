@@ -4,7 +4,6 @@
 
 ### Final-Year B.E. IT Student (2027) | Java & Python Developer | Full-Stack & AI/RAG Builder
 
-![Profile Views](https://komarev.com/ghpvc/?username=MauryaD89&color=0e75b6&style=flat-square&label=Profile+Views)
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Java+%26+Python+Programmer;Building+AI+%26+RAG+Solutions;Final-Year+IT+Undergraduate+(2027)" alt="Typing SVG" />
